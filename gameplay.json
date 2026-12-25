@@ -7,7 +7,8 @@
     "ReferenceVehicleMass": 1200.0,
     "DamageWeightExponent": 0.5,
     "KnockbackPerSpeed": 1.0,
-    "Restitution": 0.4
+    "Restitution": 0.4,
+    "RattledDamageShare": 0.5
   },
   "Launch": {
     "MaxLaunchSpeed": 18.0,

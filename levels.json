@@ -1,0 +1,163 @@
+{
+  "Difficulty": {
+    "KillTargetBase": 600,
+    "KillTargetLogGrowth": 0.8,
+    "AliveCapAtLevel1": 100,
+    "AliveCapMax": 1000,
+    "AliveCapSaturationLevel": 10,
+    "AliveStartFraction": 0.5,
+    "Elite": { "RadiusScale": 1.6, "HealthMultiplier": 6, "DamageMultiplier": 1.5, "MassMultiplier": 3, "XpMultiplier": 10 },
+    "Boss": { "RadiusScale": 2.5, "HealthMultiplier": 20, "DamageMultiplier": 2, "MassMultiplier": 8, "XpMultiplier": 30 },
+    "BossCrowdShare": 0.4
+  },
+  "Levels": [
+    {
+      "LevelName": "Warm Up",
+      "ArenaId": "Arena_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 }
+      ]
+    },
+    {
+      "LevelName": "Fender Bender",
+      "ArenaId": "Arena_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.25 }
+      ],
+      "Events": [
+        { "At": 0.5, "Type": "Wave", "EnemyId": "Berrymon", "Count": 80 }
+      ]
+    },
+    {
+      "LevelName": "Pile Up",
+      "ArenaId": "GreenPastures_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.4 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.15, "FromProgress": 0.4 }
+      ],
+      "Events": [
+        { "At": 0.5, "Type": "Elite", "EnemyId": "Orangemon", "Count": 1 }
+      ]
+    },
+    {
+      "LevelName": "Rush Hour",
+      "ArenaId": "GreenPastures_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.7 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.2 }
+      ],
+      "Events": [
+        { "At": 0.33, "Type": "Wave", "EnemyId": "Tomator", "Count": 200 },
+        { "At": 0.66, "Type": "Wave", "EnemyId": "Berrymon", "Count": 150 }
+      ]
+    },
+    {
+      "LevelName": "Heavy Traffic",
+      "ArenaId": "Arena_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.5 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.25 },
+        { "EnemyId": "Watator", "SpawnWeight": 0.05, "FromProgress": 0.5 }
+      ],
+      "Events": [
+        { "At": 0.5, "Type": "Elite", "EnemyId": "Orangemon", "Count": 2 },
+        { "At": 1, "Type": "Boss", "EnemyId": "Watator" }
+      ]
+    },
+    {
+      "LevelName": "Crash Course",
+      "ArenaId": "GreenPastures_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.5 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.25 },
+        { "EnemyId": "Bananamon", "SpawnWeight": 0.04, "FromProgress": 0.4 }
+      ],
+      "Events": [
+        { "At": 0.4, "Type": "Wave", "EnemyId": "Bananamon", "Count": 10 },
+        { "At": 0.7, "Type": "Elite", "EnemyId": "Bananamon", "Count": 2 }
+      ]
+    },
+    {
+      "LevelName": "Meat Grinder",
+      "ArenaId": "Arena_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 0.6 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 1 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.2 },
+        { "EnemyId": "Watator", "SpawnWeight": 0.08 },
+        { "EnemyId": "Bananamon", "SpawnWeight": 0.04 }
+      ],
+      "Events": [
+        { "At": 0.3, "Type": "Wave", "EnemyId": "Berrymon", "Count": 200 },
+        { "At": 0.6, "Type": "Elite", "EnemyId": "Watator", "Count": 2 }
+      ]
+    },
+    {
+      "LevelName": "Gridlock",
+      "ArenaId": "GreenPastures_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.5 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.3 },
+        { "EnemyId": "Watator", "SpawnWeight": 0.08 },
+        { "EnemyId": "Coconaut", "SpawnWeight": 0.03, "FromProgress": 0.5 }
+      ],
+      "Events": [
+        { "At": 0.35, "Type": "Elite", "EnemyId": "Coconaut", "Count": 1 },
+        { "At": 0.7, "Type": "Wave", "EnemyId": "Orangemon", "Count": 60 }
+      ]
+    },
+    {
+      "LevelName": "Total Wreck",
+      "ArenaId": "Arena_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 0.8 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.8 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.4 },
+        { "EnemyId": "Watator", "SpawnWeight": 0.1 },
+        { "EnemyId": "Bananamon", "SpawnWeight": 0.06 }
+      ],
+      "Events": [
+        { "At": 0.3, "Type": "Wave", "EnemyId": "Tomator", "Count": 300 },
+        { "At": 0.55, "Type": "Elite", "EnemyId": "Watator", "Count": 3 },
+        { "At": 0.8, "Type": "Wave", "EnemyId": "Berrymon", "Count": 250 }
+      ]
+    },
+    {
+      "LevelName": "Derby Day",
+      "ArenaId": "GreenPastures_1",
+      "EnemySet": [
+        { "EnemyId": "Tomator", "SpawnWeight": 1 },
+        { "EnemyId": "Berrymon", "SpawnWeight": 0.8 },
+        { "EnemyId": "Orangemon", "SpawnWeight": 0.4 },
+        { "EnemyId": "Watator", "SpawnWeight": 0.12 },
+        { "EnemyId": "Bananamon", "SpawnWeight": 0.06 },
+        { "EnemyId": "Coconaut", "SpawnWeight": 0.04 }
+      ],
+      "Events": [
+        { "At": 0.3, "Type": "Wave", "EnemyId": "Berrymon", "Count": 250 },
+        { "At": 0.6, "Type": "Elite", "EnemyId": "Coconaut", "Count": 3 },
+        { "At": 1, "Type": "Boss", "EnemyId": "Coconaut" }
+      ]
+    }
+  ],
+  "Endless": {
+    "Arenas": [
+      { "ArenaId": "Arena_1", "Name": "Junkyard" },
+      { "ArenaId": "GreenPastures_1", "Name": "Green Pastures" }
+    ],
+    "Enemies": [
+      { "EnemyId": "Tomator", "SpawnWeight": 1 },
+      { "EnemyId": "Berrymon", "SpawnWeight": 0.6 },
+      { "EnemyId": "Orangemon", "SpawnWeight": 0.3 },
+      { "EnemyId": "Watator", "SpawnWeight": 0.1 },
+      { "EnemyId": "Bananamon", "SpawnWeight": 0.06 },
+      { "EnemyId": "Coconaut", "SpawnWeight": 0.04 }
+    ]
+  }
+}

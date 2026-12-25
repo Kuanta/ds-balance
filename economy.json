@@ -1,0 +1,183 @@
+{
+  "Gold": {
+    "GoldPerKill": 0.5,
+    "GoldStep": 50,
+    "WinMultiplier": 1.5,
+    "FailMultiplier": 0.25
+  },
+  "Vehicles": {
+    "agent": {
+      "Price": 5000,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "guardian": {
+      "Price": 8000,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "muscle": {
+      "Price": 6000,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "offroad": {
+      "Price": 4000,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "smarty": {
+      "Price": 1500,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "speedstr": {
+      "Price": 7000,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "tostos": {
+      "Price": 0,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    },
+    "worker": {
+      "Price": 2000,
+      "LevelUpBasePrice": 500,
+      "LevelUpPricePerLevel": 500
+    }
+  },
+  "Weapons": {
+    "backaxe": {
+      "Price": 400
+    },
+    "backchainsaw": {
+      "Price": 300
+    },
+    "backharvester": {
+      "Price": 500
+    },
+    "backroller": {
+      "Price": 450
+    },
+    "backshoveler": {
+      "Price": 350
+    },
+    "backspikedbumper": {
+      "Price": 250
+    },
+    "backspikes": {
+      "Price": 150
+    },
+    "bladedwings": {
+      "Price": 600
+    },
+    "frontaxe": {
+      "Price": 400
+    },
+    "frontchainsaw": {
+      "Price": 300
+    },
+    "frontharvester": {
+      "Price": 500
+    },
+    "frontroller": {
+      "Price": 450
+    },
+    "frontshoveler": {
+      "Price": 350
+    },
+    "frontspikedbumper": {
+      "Price": 250
+    },
+    "frontspikes": {
+      "Price": 150
+    },
+    "katana": {
+      "Price": 600
+    },
+    "sidesaw": {
+      "Price": 100
+    },
+    "wreckingball": {
+      "Price": 400
+    }
+  },
+  "Perks": {
+    "Perk_Boomerang": {
+      "UnlockPrice": 0,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_FreezeWave": {
+      "UnlockPrice": 2500,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_Grenade": {
+      "UnlockPrice": 500,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_Laser": {
+      "UnlockPrice": 1200,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_OrbitBlades": {
+      "UnlockPrice": 800,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_Rocket": {
+      "UnlockPrice": 0,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_Shockwave": {
+      "UnlockPrice": 1500,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_Tesla": {
+      "UnlockPrice": 2000,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.2
+    },
+    "Perk_BruteForce": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    },
+    "Perk_HeavyChassis": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    },
+    "Perk_ReinforcedFrame": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    },
+    "Perk_SharpSteering": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    },
+    "Perk_TopSpeed": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    },
+    "Perk_Turbo": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    },
+    "Perk_SideWeapons": {
+      "UnlockPrice": 100,
+      "UpgradeBasePrice": 100,
+      "UpgradePriceGrowth": 1.5
+    }
+  }
+}

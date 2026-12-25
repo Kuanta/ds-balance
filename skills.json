@@ -1,0 +1,341 @@
+{
+  "Skills": {
+    "Skill_Boomerang": {
+      "SkillCooldown": 3.5,
+      "Variables": {
+        "Damage": {
+          "Base": 12.0,
+          "PerRank": 5.0
+        },
+        "Count": {
+          "Base": 1.0,
+          "PerRank": 0.5
+        },
+        "Range": {
+          "Base": 14.0,
+          "PerRank": 0.0
+        }
+      }
+    },
+    "Skill_FreezeWave": {
+      "SkillCooldown": 5.0,
+      "Variables": {
+        "Range": {
+          "Base": 25.0,
+          "PerRank": 1.0
+        },
+        "Slow": {
+          "Base": 0.75,
+          "PerRank": 0.1
+        },
+        "SlowTime": {
+          "Base": 3.0,
+          "PerRank": 0.4
+        },
+        "Width": {
+          "Base": 10.0,
+          "PerRank": 0.0
+        },
+        "Damage": {
+          "Base": 6.0,
+          "PerRank": 2.0
+        }
+      }
+    },
+    "Skill_Grenade": {
+      "SkillCooldown": 3.0,
+      "Variables": {
+        "Damage": {
+          "Base": 30.0,
+          "PerRank": 12.0
+        },
+        "Radius": {
+          "Base": 3.0,
+          "PerRank": 0.5
+        },
+        "Range": {
+          "Base": 18.0,
+          "PerRank": 0.0
+        }
+      }
+    },
+    "Skill_Laser": {
+      "SkillCooldown": 4.0,
+      "Variables": {
+        "Damage": {
+          "Base": 20.0,
+          "PerRank": 8.0
+        },
+        "Arc": {
+          "Base": 60.0,
+          "PerRank": 20.0
+        },
+        "SweepSpeed": {
+          "Base": 100.0,
+          "PerRank": 0.0
+        },
+        "Range": {
+          "Base": 22.0,
+          "PerRank": 0.0
+        },
+        "Width": {
+          "Base": 1.6,
+          "PerRank": 0.0
+        }
+      }
+    },
+    "Skill_Molotov": {
+      "SkillCooldown": 3.0,
+      "Variables": {
+        "Damage": {
+          "Base": 1.0,
+          "PerRank": 1.0
+        },
+        "Radius": {
+          "Base": 6.0,
+          "PerRank": 0.5
+        },
+        "BurnDps": {
+          "Base": 4.0,
+          "PerRank": 2.0
+        },
+        "BurnDuration": {
+          "Base": 4.0,
+          "PerRank": 0.5
+        },
+        "Range": {
+          "Base": 18.0,
+          "PerRank": 0.0
+        }
+      }
+    },
+    "Skill_OrbitBlades": {
+      "SkillCooldown": 5.0,
+      "Variables": {
+        "Damage": {
+          "Base": 10.0,
+          "PerRank": 4.0
+        },
+        "Count": {
+          "Base": 2.0,
+          "PerRank": 0.0
+        },
+        "Radius": {
+          "Base": 10.0,
+          "PerRank": 0.6
+        },
+        "Life": {
+          "Base": 2.5,
+          "PerRank": 0.0
+        },
+        "AngularSpeed": {
+          "Base": 270.0,
+          "PerRank": 0.0
+        }
+      }
+    },
+    "Skill_Rocket": {
+      "SkillCooldown": 3.0,
+      "Variables": {
+        "Damage": {
+          "Base": 35.0,
+          "PerRank": 12.0
+        },
+        "Radius": {
+          "Base": 3.0,
+          "PerRank": 0.3
+        },
+        "FlightTime": {
+          "Base": 2.0,
+          "PerRank": 0.0
+        },
+        "ExplodeAfterHits": {
+          "Base": 1.0,
+          "PerRank": 0.0
+        },
+        "PathDamageShare": {
+          "Base": 0.4,
+          "PerRank": 0.0
+        },
+        "Knockback": {
+          "Base": 5.0,
+          "PerRank": 0.0
+        },
+        "PathKnockback": {
+          "Base": 10.0,
+          "PerRank": 0.0
+        }
+      }
+    },
+    "Skill_Shockwave": {
+      "SkillCooldown": 1.2,
+      "Variables": {
+        "Damage": {
+          "Base": 25.0,
+          "PerRank": 10.0
+        },
+        "Radius": {
+          "Base": 6.0,
+          "PerRank": 0.8
+        }
+      }
+    },
+    "Skill_Tesla": {
+      "SkillCooldown": 1.5,
+      "Variables": {
+        "Damage": {
+          "Base": 14.0,
+          "PerRank": 5.0
+        },
+        "Jumps": {
+          "Base": 6.0,
+          "PerRank": 1.0
+        },
+        "ShockTime": {
+          "Base": 1.0,
+          "PerRank": 0.0
+        },
+        "Range": {
+          "Base": 18.0,
+          "PerRank": 0.0
+        },
+        "JumpRange": {
+          "Base": 6.0,
+          "PerRank": 0.0
+        },
+        "Falloff": {
+          "Base": 0.9,
+          "PerRank": 0.0
+        }
+      }
+    }
+  },
+  "Perks": {
+    "Perk_Boomerang": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_FreezeWave": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_Grenade": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_Laser": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_OrbitBlades": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_Rocket": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_Shockwave": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_Tesla": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.06,
+      "MaxUpgradeLevel": 20
+    },
+    "Perk_BruteForce": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0,
+      "Variables": {
+        "Value": {
+          "Base": 0.2,
+          "PerRank": 0.2
+        }
+      }
+    },
+    "Perk_HeavyChassis": {
+      "MaxRank": 4,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0,
+      "Variables": {
+        "Value": {
+          "Base": 0.25,
+          "PerRank": 0.25
+        }
+      }
+    },
+    "Perk_ReinforcedFrame": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0,
+      "Variables": {
+        "Value": {
+          "Base": 0.2,
+          "PerRank": 0.2
+        }
+      }
+    },
+    "Perk_SharpSteering": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0,
+      "Variables": {
+        "Value": {
+          "Base": 0.1,
+          "PerRank": 0.1
+        }
+      }
+    },
+    "Perk_TopSpeed": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0,
+      "Variables": {
+        "Value": {
+          "Base": 0.08,
+          "PerRank": 0.08
+        }
+      }
+    },
+    "Perk_Turbo": {
+      "MaxRank": 5,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0,
+      "Variables": {
+        "Value": {
+          "Base": 0.15,
+          "PerRank": 0.15
+        }
+      }
+    },
+    "Perk_SideWeapons": {
+      "MaxRank": 1,
+      "PerkAppearChance": 1.0,
+      "UpgradeBonusPerLevel": 0.1,
+      "MaxUpgradeLevel": 0
+    }
+  }
+}

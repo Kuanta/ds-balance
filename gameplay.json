@@ -1,0 +1,36 @@
+{
+  "Ram": {
+    "HitCooldown": 0.5,
+    "DamageStartSpeed": 4.0,
+    "HitReferenceSpeed": 20.0,
+    "DamageVariance": 0.35,
+    "ReferenceVehicleMass": 1200.0,
+    "DamageWeightExponent": 0.5,
+    "KnockbackPerSpeed": 1.0,
+    "Restitution": 0.4
+  },
+  "Launch": {
+    "MaxLaunchSpeed": 18.0,
+    "LaunchLift": 0.45,
+    "LaunchForwardBias": 1.0,
+    "LaunchMassExponent": 0.35,
+    "ReferenceEnemyMass": 60.0
+  },
+  "WallCrash": {
+    "MinImpactSpeed": 6.0,
+    "DamagePerSpeed": 2.0,
+    "Cooldown": 0.4
+  },
+  "Spawning": {
+    "SpawnInterval": 0.1,
+    "MinBatchSize": 8,
+    "MaxBatchSize": 14
+  },
+  "RunLevel": {
+    "Choices": 3,
+    "RunLevelCurve": {
+      "BaseRequirement": 20.0,
+      "GrowthFactor": 1.35
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "Bananamon": {
+    "MaxHealth": {
+      "BaseValue": 40.0,
+      "ValuePerLevel": 4.0
+    },
+    "Damage": {
+      "BaseValue": 5.0,
+      "ValuePerLevel": 0.25
+    },
+    "Speed": {
+      "BaseValue": 3.0,
+      "ValuePerLevel": 0.03
+    },
+    "Radius": 1.25,
+    "Mass": {
+      "BaseValue": 200.0,
+      "ValuePerLevel": 4.0
+    },
+    "XpValue": 5.0,
+    "AttackWindup": 1.2,
+    "AttackRange": 18.0,
+    "StopDistance": 14.0,
+    "StrikeRange": 0.0,
+    "AttackCooldown": 1.5,
+    "Poise": 0.0,
+    "AimLead": 1.0,
+    "AimSpread": 3.0
+  },
+  "Berrymon": {
+    "MaxHealth": {
+      "BaseValue": 10.0,
+      "ValuePerLevel": 1.0
+    },
+    "Damage": {
+      "BaseValue": 3.0,
+      "ValuePerLevel": 0.15
+    },
+    "Speed": {
+      "BaseValue": 8.5,
+      "ValuePerLevel": 0.085
+    },
+    "Radius": 0.95,
+    "Mass": {
+      "BaseValue": 25.0,
+      "ValuePerLevel": 0.5
+    },
+    "XpValue": 1.0,
+    "AttackWindup": 0.4,
+    "AttackRange": 1.3,
+    "StopDistance": 0.0,
+    "StrikeRange": 1.8,
+    "AttackCooldown": 0.9,
+    "Poise": 0.0,
+    "AimLead": 0.0,
+    "AimSpread": 0.0
+  },
+  "Coconaut": {
+    "MaxHealth": {
+      "BaseValue": 150.0,
+      "ValuePerLevel": 15.0
+    },
+    "Damage": {
+      "BaseValue": 12.0,
+      "ValuePerLevel": 0.6
+    },
+    "Speed": {
+      "BaseValue": 2.2,
+      "ValuePerLevel": 0.022
+    },
+    "Radius": 1.75,
+    "Mass": {
+      "BaseValue": 700.0,
+      "ValuePerLevel": 14.0
+    },
+    "XpValue": 6.0,
+    "AttackWindup": 1.0,
+    "AttackRange": 2.2,
+    "StopDistance": 0.0,
+    "StrikeRange": 3.0,
+    "AttackCooldown": 2.0,
+    "Poise": 0.0,
+    "AimLead": 0.0,
+    "AimSpread": 0.0
+  },
+  "Orangemon": {
+    "MaxHealth": {
+      "BaseValue": 45.0,
+      "ValuePerLevel": 4.5
+    },
+    "Damage": {
+      "BaseValue": 8.0,
+      "ValuePerLevel": 0.4
+    },
+    "Speed": {
+      "BaseValue": 3.0,
+      "ValuePerLevel": 0.03
+    },
+    "Radius": 1.5,
+    "Mass": {
+      "BaseValue": 250.0,
+      "ValuePerLevel": 5.0
+    },
+    "XpValue": 3.0,
+    "AttackWindup": 0.8,
+    "AttackRange": 1.8,
+    "StopDistance": 0.0,
+    "StrikeRange": 2.4,
+    "AttackCooldown": 1.6,
+    "Poise": 0.0,
+    "AimLead": 0.0,
+    "AimSpread": 0.0
+  },
+  "Tomator": {
+    "MaxHealth": {
+      "BaseValue": 20.0,
+      "ValuePerLevel": 1.2
+    },
+    "Damage": {
+      "BaseValue": 4.0,
+      "ValuePerLevel": 0.2
+    },
+    "Speed": {
+      "BaseValue": 7.0,
+      "ValuePerLevel": 0.07
+    },
+    "Radius": 1.0,
+    "Mass": {
+      "BaseValue": 30.0,
+      "ValuePerLevel": 0.6
+    },
+    "XpValue": 1.0,
+    "AttackWindup": 0.5,
+    "AttackRange": 1.5,
+    "StopDistance": 0.0,
+    "StrikeRange": 2.0,
+    "AttackCooldown": 1.0,
+    "Poise": 0.0,
+    "AimLead": 0.0,
+    "AimSpread": 0.0
+  },
+  "Watator": {
+    "MaxHealth": {
+      "BaseValue": 80.0,
+      "ValuePerLevel": 8.0
+    },
+    "Damage": {
+      "BaseValue": 15.0,
+      "ValuePerLevel": 0.75
+    },
+    "Speed": {
+      "BaseValue": 2.5,
+      "ValuePerLevel": 0.025
+    },
+    "Radius": 1.9,
+    "Mass": {
+      "BaseValue": 400.0,
+      "ValuePerLevel": 8.0
+    },
+    "XpValue": 5.0,
+    "AttackWindup": 0.25,
+    "AttackRange": 3.0,
+    "StopDistance": 0.2,
+    "StrikeRange": 2.0,
+    "AttackCooldown": 2.5,
+    "Poise": 0.0,
+    "AimLead": 0.0,
+    "AimSpread": 0.0
+  }
+}

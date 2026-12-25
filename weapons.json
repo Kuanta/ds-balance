@@ -1,0 +1,218 @@
+{
+  "backaxe": {
+    "DamageScale": 1.8,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 3.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "backchainsaw": {
+    "DamageScale": 0.9,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 1.0
+    }
+  },
+  "backharvester": {
+    "DamageScale": 1.1,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.4
+    },
+    "StatBonuses": {
+      "SlowResistance": 0.25
+    }
+  },
+  "backroller": {
+    "DamageScale": 0.5,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.5
+    },
+    "StatBonuses": {
+      "SlowResistance": 0.75
+    }
+  },
+  "backshoveler": {
+    "DamageScale": 0.8,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 2.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    },
+    "StatBonuses": {
+      "SlowResistance": 0.5
+    }
+  },
+  "backspikedbumper": {
+    "DamageScale": 1.4,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 4.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "backspikes": {
+    "DamageScale": 1.0,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 4.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "bladedwings": {
+    "DamageScale": 1.2,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 6.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "frontaxe": {
+    "DamageScale": 1.8,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 3.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "frontchainsaw": {
+    "DamageScale": 0.9,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 1.0
+    }
+  },
+  "frontharvester": {
+    "DamageScale": 1.1,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.4
+    },
+    "StatBonuses": {
+      "SlowResistance": 0.25
+    }
+  },
+  "frontroller": {
+    "DamageScale": 0.5,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.5
+    },
+    "StatBonuses": {
+      "SlowResistance": 0.75
+    }
+  },
+  "frontshoveler": {
+    "DamageScale": 0.8,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 2.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    },
+    "StatBonuses": {
+      "SlowResistance": 0.5
+    }
+  },
+  "frontspikedbumper": {
+    "DamageScale": 1.4,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 4.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "frontspikes": {
+    "DamageScale": 1.0,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 4.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "katana": {
+    "DamageScale": 1.6,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 6.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  },
+  "sidesaw": {
+    "DamageScale": 0.2,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.6
+    }
+  },
+  "wreckingball": {
+    "DamageScale": 1.2,
+    "FlatDamage": 8.0,
+    "DamagePerLevel": 0.1,
+    "Volume": {
+      "HitInterval": 0.4,
+      "MinDamageSpeed": 0.0,
+      "FullDamageSpeed": 15.0,
+      "StandstillDamage": 0.3
+    }
+  }
+}

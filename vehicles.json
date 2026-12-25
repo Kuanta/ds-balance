@@ -1,0 +1,226 @@
+{
+  "agent": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "guardian": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "muscle": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 120.0,
+        "PerLevel": 12.0
+      },
+      "MaxSpeed": {
+        "Base": 28.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 16.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 30.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 16.0,
+        "PerLevel": 1.6
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "offroad": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "smarty": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "speedstr": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "tostos": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  },
+  "worker": {
+    "Stats": {
+      "MaxHealth": {
+        "Base": 80.0,
+        "PerLevel": 8.0
+      },
+      "MaxSpeed": {
+        "Base": 24.0,
+        "PerLevel": 0.0
+      },
+      "Acceleration": {
+        "Base": 18.0,
+        "PerLevel": 0.0
+      },
+      "TurnRate": {
+        "Base": 40.0,
+        "PerLevel": 0.0
+      },
+      "Damage": {
+        "Base": 10.0,
+        "PerLevel": 1.0
+      },
+      "SlowResistance": {
+        "Base": 1.0,
+        "PerLevel": 0.0
+      }
+    }
+  }
+}
